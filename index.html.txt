@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AyanHosting - Free Minecraft Hosting</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-900 text-white font-sans">
+  <!-- Navbar -->
+  <header class="bg-gray-800 p-4 shadow-md">
+    <div class="max-w-6xl mx-auto flex justify-between items-center">
+      <h1 class="text-2xl font-bold text-green-400">AyanHosting</h1>
+      <nav>
+        <ul class="flex space-x-6">
+          <li><a href="#plans" class="hover:text-green-400">Plans</a></li>
+          <li><a href="#about" class="hover:text-green-400">About</a></li>
+          <li><a href="#contact" class="hover:text-green-400">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="text-center py-20 bg-gradient-to-r from-green-600 to-blue-600">
+    <h2 class="text-5xl font-extrabold mb-4">Free 24/7 Minecraft Hosting</h2>
+    <p class="text-lg mb-6">Get your own public Minecraft server with up to 10GB RAM!</p>
+    <a href="#plans" class="bg-white text-gray-900 font-bold px-6 py-3 rounded-lg shadow hover:bg-gray-200">View Plans</a>
+  </section>
+
+  <!-- Plans Section -->
+  <section id="plans" class="max-w-6xl mx-auto py-16 px-6">
+    <h3 class="text-3xl font-bold text-center mb-10">Choose Your Plan</h3>
+    <div class="grid md:grid-cols-3 gap-8">
+      <!-- Plan 1 -->
+      <div class="bg-gray-800 rounded-2xl shadow-lg p-6 text-center">
+        <h4 class="text-xl font-bold mb-2">Starter</h4>
+        <p class="text-green-400 text-3xl font-extrabold mb-4">2 GB RAM</p>
+        <ul class="mb-6 space-y-2">
+          <li>✔ Always Online</li>
+          <li>✔ DDoS Protection</li>
+          <li>✔ Free Subdomain</li>
+        </ul>
+        <button class="bg-green-500 hover:bg-green-600 px-6 py-2 rounded-lg font-bold">Get Started</button>
+      </div>
+      <!-- Plan 2 -->
+      <div class="bg-gray-800 rounded-2xl shadow-lg p-6 text-center border-2 border-green-500">
+        <h4 class="text-xl font-bold mb-2">Pro</h4>
+        <p class="text-green-400 text-3xl font-extrabold mb-4">6 GB RAM</p>
+        <ul class="mb-6 space-y-2">
+          <li>✔ Always Online</li>
+          <li>✔ DDoS Protection</li>
+          <li>✔ Free Subdomain</li>
+          <li>✔ Premium Support</li>
+        </ul>
+        <button class="bg-green-500 hover:bg-green-600 px-6 py-2 rounded-lg font-bold">Choose Pro</button>
+      </div>
+      <!-- Plan 3 -->
+      <div class="bg-gray-800 rounded-2xl shadow-lg p-6 text-center">
+        <h4 class="text-xl font-bold mb-2">Ultimate</h4>
+        <p class="text-green-400 text-3xl font-extrabold mb-4">10 GB RAM</p>
+        <ul class="mb-6 space-y-2">
+          <li>✔ Always Online</li>
+          <li>✔ DDoS Protection</li>
+          <li>✔ Free Subdomain</li>
+          <li>✔ Premium Support</li>
+          <li>✔ Unlimited Slots</li>
+        </ul>
+        <button class="bg-green-500 hover:bg-green-600 px-6 py-2 rounded-lg font-bold">Go Ultimate</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section id="about" class="bg-gray-800 py-16 px-6">
+    <div class="max-w-4xl mx-auto text-center">
+      <h3 class="text-3xl font-bold mb-6">Why Choose AyanHosting?</h3>
+      <p class="text-lg text-gray-300">
+        We provide free 24/7 Minecraft hosting with powerful servers, DDoS protection, and zero downtime.
+        Whether you’re creating a small SMP for friends or a large public server, we’ve got you covered.
+      </p>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="max-w-4xl mx-auto py-16 px-6 text-center">
+    <h3 class="text-3xl font-bold mb-6">Contact Us</h3>
+    <p class="mb-4">Have questions? Reach us at:</p>
+    <a href="mailto:support@ayanhosting.com" class="text-green-400 underline">support@ayanhosting.com</a>
+  </section>
+
+  <!-- Login / Signup Modal -->
+  <div id="authModal" class="fixed inset-0 bg-black bg-opacity-70 flex items-center justify-center hidden">
+    <div class="bg-gray-800 rounded-xl p-8 w-96 text-white relative">
+      <span id="closeModal" class="absolute top-2 right-4 cursor-pointer text-gray-400 hover:text-white">✖</span>
+      <h2 id="modalTitle" class="text-2xl font-bold mb-4 text-center">Login</h2>
+      <form id="authForm" class="space-y-4">
+        <input type="text" id="username" placeholder="Username" class="w-full p-2 rounded bg-gray-700 focus:outline-green-400" required>
+        <input type="password" id="password" placeholder="Password" class="w-full p-2 rounded bg-gray-700 focus:outline-green-400" required>
+        <button type="submit" class="w-full bg-green-500 hover:bg-green-600 p-2 rounded font-bold">Submit</button>
+      </form>
+      <p id="switchText" class="text-center mt-4 text-gray-400 cursor-pointer hover:text-white">Don't have an account? Sign Up</p>
+    </div>
+  </div>
+
+  <!-- Buttons to Open Modal -->
+  <div class="text-center py-6">
+    <button id="loginBtn" class="bg-green-500 hover:bg-green-600 px-4 py-2 rounded font-bold mr-4">Login</button>
+    <button id="signupBtn" class="bg-blue-500 hover:bg-blue-600 px-4 py-2 rounded font-bold">Sign Up</button>
+  </div>
+
+  <script>
+    const authModal = document.getElementById('authModal');
+    const loginBtn = document.getElementById('loginBtn');
+    const signupBtn = document.getElementById('signupBtn');
+    const closeModal = document.getElementById('closeModal');
+    const modalTitle = document.getElementById('modalTitle');
+    const switchText = document.getElementById('switchText');
+    const authForm = document.getElementById('authForm');
+    let isLogin = true;
+
+    loginBtn.addEventListener('click', () => {
+      isLogin = true;
+      modalTitle.textContent = 'Login';
+      switchText.textContent = "Don't have an account? Sign Up";
+      authModal.classList.remove('hidden');
+    });
+
+    signupBtn.addEventListener('click', () => {
+      isLogin = false;
+      modalTitle.textContent = 'Sign Up';
+      switchText.textContent = "Already have an account? Login";
+      authModal.classList.remove('hidden');
+    });
+
+    closeModal.addEventListener('click', () => authModal.classList.add('hidden'));
+
+    switchText.addEventListener('click', () => {
+      isLogin = !isLogin;
+      if(isLogin){
+        modalTitle.textContent = 'Login';
+        switchText.textContent = "Don't have an account? Sign Up";
+      } else {
+        modalTitle.textContent = 'Sign Up';
+        switchText.textContent = "Already have an account? Login";
+      }
+    });
+
+    authForm.addEventListener('submit', (e) => {
+      e.preventDefault();
+      const username = document.getElementById('username').value;
+      const password = document.getElementById('password').value;
+      if(isLogin){
+        alert(`Logged in as ${username}`);
+      } else {
+        alert(`Account created for ${username}`);
+      }
+      authModal.classList.add('hidden');
+      authForm.reset();
+    });
+  </script>
+</body>
+</html>
